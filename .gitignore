@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+virtualenv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Node.js Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Sensitive Information
+.env
+
+# IDE and OS Specific Files
+.idea/
+.vscode/
+Thumbs.db
+*.log
+
+# Other
+*.swp  # Vim swap files
+*.tmp  # Temporary files
